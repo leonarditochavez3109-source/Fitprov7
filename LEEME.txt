@@ -1,0 +1,15 @@
+FITPRO V7 — INSTALACIÓN Y NOVEDADES
+
+1. Descomprime FitPro-V7.zip.
+2. En Acode o GitHub, sube los archivos de la carpeta fitpro-v7 a tu repositorio de GitHub Pages.
+3. Espera a que GitHub Pages publique los cambios y abre tu sitio con Chrome.
+4. Si tenías instalada la V6, recarga la página (o cierra y vuelve a abrir la app) para que el Service Worker actualice a fitpro-v7.0.
+
+NOVEDADES EN V7
+- Normalización automática de la URL del endpoint HTTPS (agrega https:// si falta y limpia espacios/comillas).
+- Vista previa completa de la URL debajo del campo de texto para verificar que no se corta en pantallas móviles.
+- Botón «Probar conexión» para verificar la respuesta del Worker de Cloudflare al instante.
+- Mejor diagnóstico de errores HTTP y JSON al analizar fotos de comida.
+
+COMPATIBILIDAD DE DATOS
+- Conserva intactas todas las claves de V5/V6: fitpro_meals, fitpro_sessions, fitpro_measures, fitpro_recipes, fitpro_favorites, fitpro_profile, fitpro_scan_endpoint y la base IndexedDB FitProLocal.
